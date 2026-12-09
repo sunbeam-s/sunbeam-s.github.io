@@ -8,18 +8,24 @@
   <meta name="theme-color" content="#0A1A33">
   <meta name="color-scheme" content="dark">
 
+  <link rel="canonical" href="https://sunbeam-s.github.io/">
   <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://sunbeam-s.github.io/">
+  <meta property="og:site_name" content="Sunbeam Sikdar">
   <meta property="og:title" content="Sunbeam Sikdar, Technical Projects & Operations Manager">
-  <meta property="og:description" content="I lead embedded systems and IoT projects from a client's first requirement to hardware running in the field.">
-  <meta property="og:image" content="assets/og.jpg">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:description" content="I lead embedded systems and IoT projects for international clients, from first requirement to deployment.">
+  <meta property="og:image" content="https://sunbeam-s.github.io/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Sunbeam Sikdar, Manager, Technical Projects and Operations at Droidco">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230A1A33'/%3E%3Crect x='9' y='9' width='14' height='14' rx='2' fill='%23D9A066'/%3E%3Cpath d='M12 5v4M16 5v4M20 5v4M12 23v4M16 23v4M20 23v4M5 12h4M5 16h4M5 20h4M23 12h4M23 16h4M23 20h4' stroke='%23D9A066' stroke-width='1.6'/%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/portrait.png">
+  <link rel="preload" as="image" href="assets/portrait.webp" type="image/webp">
   <link rel="stylesheet" href="styles.css">
 
   <script>document.documentElement.classList.add('js');</script>
@@ -34,7 +40,7 @@
     "alumniOf": { "@type": "CollegeOrUniversity", "name": "Daffodil International University" },
     "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
     "email": "mailto:sunbeamskr06@gmail.com",
-    "sameAs": ["https://www.linkedin.com/in/sunbeam-sikdar"]
+    "sameAs": ["https://www.linkedin.com/in/sunbeam-sikdar", "https://github.com/sunbeam-s"]
   }
   </script>
 
@@ -65,19 +71,21 @@
       </a>
       <div class="nav-right">
         <nav aria-label="Sections">
-          <ul class="nav-links">
+          <ul class="nav-links" id="nav-menu">
             <li><a href="#approach">Approach</a></li>
             <li><a href="#work">Work</a></li>
             <li><a href="#achievements">Achievements</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#education">Education</a></li>
             <li><a href="#contact">Contact</a></li>
+            <li class="nav-cv"><a href="assets/Sunbeam_Sikdar_CV.pdf" download>Download CV</a></li>
           </ul>
         </nav>
         <a class="btn btn-ghost btn-sm" href="assets/Sunbeam_Sikdar_CV.pdf" download>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
           Download CV
         </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu"><span aria-hidden="true"></span></button>
       </div>
     </div>
   </header>
@@ -112,9 +120,11 @@
             <span class="layer layer-copper" aria-hidden="true"></span>
             <span class="layer layer-sub" aria-hidden="true"></span>
             <div class="portrait-face">
-              <img src="assets/portrait.png" width="900" height="900" alt="Portrait of Sunbeam Sikdar in a dark suit">
+              <picture>
+                <source srcset="assets/portrait.webp" type="image/webp">
+                <img src="assets/portrait.png" width="900" height="900" alt="Portrait of Sunbeam Sikdar in a dark suit">
+              </picture>
             </div>
-            <figcaption class="portrait-status"><i aria-hidden="true"></i>Open to opportunities</figcaption>
           </div>
         </figure>
       </div>
@@ -155,7 +165,7 @@
               <span class="step-n" aria-hidden="true">4</span>
               <div>
                 <h3 class="h3"><span class="visually-hidden">Step 4: </span>Deliver</h3>
-                <p>Projects go from scoping through to deployment on schedule. I stay accountable for the result, not just the handover.</p>
+                <p>I lead each project end to end, from technical scoping through deployment, and manage the timeline so it's delivered on schedule.</p>
               </div>
             </li>
           </ol>
@@ -205,15 +215,21 @@
          HOW TO ADD AN ACHIEVEMENT
          1. Put the image (certificate, award photo, event photo) in the folder
             assets/achievements/ . A landscape image works best, about 1200 x 900 px.
-         2. Copy the REAL ENTRY TEMPLATE below, paste it inside <ul class="awards">,
+         2. Copy the ENTRY TEMPLATE below, paste it inside <ul class="awards">,
             and fill in the type, year, title, organisation and description.
-         3. For a text-only entry, delete the <figure class="award-media"> line.
-         4. When you have real entries, delete the three placeholder entries
-            (the ones marked class="award is-placeholder").
+         3. For a tall (portrait) image such as a poster, use
+            <figure class="award-media is-portrait"> instead.
+            For a text-only entry, delete the <figure ...> ... </figure> lines.
+         4. To add links (demo, website, code), copy the <ul class="award-links">
+            block from the NASA Space Apps entry.
 
-         REAL ENTRY TEMPLATE:
+         ENTRY TEMPLATE:
             <li class="award">
-              <figure class="award-media"><img src="assets/achievements/your-file.jpg" alt="Describe what the image shows" loading="lazy"></figure>
+              <figure class="award-media">
+                <a href="assets/achievements/your-file.jpg" target="_blank" rel="noopener" aria-label="View the image full size">
+                  <img src="assets/achievements/your-file.jpg" alt="Describe what the image shows" loading="lazy">
+                </a>
+              </figure>
               <div class="award-body">
                 <p class="award-meta"><span>Award</span><span class="award-year">2026</span></p>
                 <h3 class="h3">Name of the award or certificate</h3>
@@ -226,34 +242,41 @@
       <div class="wrap">
         <div class="col">
           <h2 class="section-title" id="achievements-title">Achievements</h2>
-          <p class="lede">Awards, certifications and milestones from my work and studies.</p>
+          <p class="lede">Recognition for work I've contributed to.</p>
 
           <ul class="awards">
-            <li class="award is-placeholder">
-              <div class="award-media is-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg><span>Image</span></div>
-              <div class="award-body">
-                <p class="award-meta"><span>Award</span><span class="award-year">2026</span></p>
-                <h3 class="h3">Achievement title</h3>
-                <p class="award-org">Awarding organisation</p>
-                <p class="award-desc">One or two sentences on what this was and why it matters.</p>
+            <!-- NASA SPACE APPS PICTURE SLOT
+                 To show the poster: save it as
+                 assets/achievements/nasa-space-apps-2026-global-nominee.jpg
+                 then replace the <div class="award-media is-emblem ..."> ... </div> block below with:
+
+                 <figure class="award-media is-portrait">
+                   <a href="assets/achievements/nasa-space-apps-2026-global-nominee.jpg" target="_blank" rel="noopener" aria-label="View the Team Shunno Global Nominee poster full size">
+                     <img src="assets/achievements/nasa-space-apps-2026-global-nominee.jpg" width="1200" height="1311" alt="NASA Space Apps Challenge 2026 Global Nominee poster showing the members of Team Shunno" loading="lazy">
+                   </a>
+                 </figure>
+            -->
+            <li class="award">
+              <div class="award-media is-emblem is-portrait" aria-hidden="true">
+                <svg class="emblem-orbit" viewBox="0 0 48 48" fill="none" stroke-linecap="round">
+                  <circle cx="24" cy="24" r="9" stroke="#D9A066" stroke-width="2"/>
+                  <ellipse cx="24" cy="24" rx="20" ry="7" transform="rotate(-22 24 24)" stroke="#5CC8FF" stroke-width="1.6"/>
+                  <circle cx="41.5" cy="17" r="2.2" fill="#5CC8FF"/>
+                </svg>
+                <span class="emblem-name">Space Apps</span>
+                <span class="emblem-year">2026</span>
+                <span class="emblem-label">Global nominee</span>
               </div>
-            </li>
-            <li class="award is-placeholder">
-              <div class="award-media is-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg><span>Image</span></div>
               <div class="award-body">
-                <p class="award-meta"><span>Certification</span><span class="award-year">2025</span></p>
-                <h3 class="h3">Achievement title</h3>
-                <p class="award-org">Awarding organisation</p>
-                <p class="award-desc">One or two sentences on what this was and why it matters.</p>
-              </div>
-            </li>
-            <li class="award is-placeholder">
-              <div class="award-media is-empty" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg><span>Image</span></div>
-              <div class="award-body">
-                <p class="award-meta"><span>Milestone</span><span class="award-year">2025</span></p>
-                <h3 class="h3">Achievement title</h3>
-                <p class="award-org">Awarding organisation</p>
-                <p class="award-desc">One or two sentences on what this was and why it matters.</p>
+                <p class="award-meta"><span>Global nominee</span><span class="award-year">2026</span></p>
+                <h3 class="h3">NASA Space Apps Challenge</h3>
+                <p class="award-org">With Team Shunno, for the challenge Field Shift: Adapting Farms with NASA Data</p>
+                <p class="award-desc">We built Furrow, a decision-support app that helps a farmer choose which crop rotation to follow as the climate shifts. It combines NASA weather, satellite crop-health and climate-projection data with the field's soil and the farmer's priorities, then recommends the rotation that holds up best across 13 climate futures.</p>
+                <ul class="award-links">
+                  <li><a href="https://youtu.be/RhFaDiyIbak" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z" fill="currentColor"/></svg>Watch the demo</a></li>
+                  <li><a href="https://ratul-islam.github.io/Furrow/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>Try the web app</a></li>
+                  <li><a href="https://github.com/Ratul-islam/Furrow" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>View the code</a></li>
+                </ul>
               </div>
             </li>
           </ul>
@@ -304,7 +327,7 @@
       <div class="wrap">
         <div class="col">
           <h2 class="section-title" id="education-title">Education</h2>
-          <p class="lede">Studying computer science while managing delivery full-time keeps theory and practice close together.</p>
+          <p class="lede">I study computer science alongside leading delivery at Droidco.</p>
 
           <ul class="edu">
             <li>
@@ -355,6 +378,8 @@
             <dd><a href="tel:+8801827204921">+880 1827 204921</a></dd>
             <dt>LinkedIn</dt>
             <dd><a href="https://www.linkedin.com/in/sunbeam-sikdar" target="_blank" rel="noopener">linkedin.com/in/sunbeam-sikdar</a></dd>
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/sunbeam-s" target="_blank" rel="noopener">github.com/sunbeam-s</a></dd>
             <dt>Location</dt>
             <dd>Dhaka, Bangladesh</dd>
           </dl>
@@ -377,9 +402,18 @@
   <footer class="footer">
     <div class="wrap">
       <span>© 2026 Sunbeam Sikdar</span>
-      <a href="#top">Back to top</a>
+      <ul class="footer-links">
+        <li><a href="https://www.linkedin.com/in/sunbeam-sikdar" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/sunbeam-s" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="#top">Back to top</a></li>
+      </ul>
     </div>
   </footer>
+
+  <dialog class="lightbox" aria-label="Image preview">
+    <form method="dialog"><button class="lightbox-close" aria-label="Close preview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form>
+    <img alt="">
+  </dialog>
 
   <script type="module">
     import * as THREE from 'three';
@@ -395,7 +429,7 @@
        ================================================================ */
     const nav = document.querySelector('.nav');
     const steps = [...document.querySelectorAll('.step')];
-    const navLinks = [...document.querySelectorAll('.nav-links a')];
+    const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
     const navTargets = navLinks.map(a => document.querySelector(a.getAttribute('href')));
     const portraitCard = document.querySelector('.portrait-card');
     let activeStep = -1;
@@ -420,6 +454,34 @@
     addEventListener('scroll', updateUI, { passive: true });
     addEventListener('resize', updateUI);
     updateUI();
+
+    // Phone and tablet menu
+    const navToggle = document.querySelector('.nav-toggle');
+    const navMenu = document.getElementById('nav-menu');
+    function setMenu(open) {
+      nav.classList.toggle('is-open', open);
+      navToggle.setAttribute('aria-expanded', String(open));
+      navToggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    navToggle.addEventListener('click', () => setMenu(!nav.classList.contains('is-open')));
+    navMenu.addEventListener('click', e => { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('click', e => { if (nav.classList.contains('is-open') && !nav.contains(e.target)) setMenu(false); });
+    addEventListener('keydown', e => {
+      if (e.key === 'Escape' && nav.classList.contains('is-open')) { setMenu(false); navToggle.focus(); }
+    });
+    matchMedia('(min-width: 1001px)').addEventListener('change', e => { if (e.matches) setMenu(false); });
+
+    // Achievement images open in a viewer; without <dialog> support the link opens the file.
+    const lightbox = document.querySelector('.lightbox');
+    const lightboxImg = lightbox.querySelector('img');
+    document.querySelectorAll('.award-media a').forEach(a => a.addEventListener('click', e => {
+      if (typeof lightbox.showModal !== 'function') return;
+      e.preventDefault();
+      lightboxImg.src = a.href;
+      lightboxImg.alt = a.querySelector('img')?.alt || '';
+      lightbox.showModal();
+    }));
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) lightbox.close(); });
 
     Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1500))])
       .then(() => requestAnimationFrame(() => root.classList.add('is-loaded')));
